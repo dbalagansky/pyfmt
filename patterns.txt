@@ -1,0 +1,12 @@
+# No async/await
+\basync\b
+\bawait\b
+
+# No OOP
+\bclass\b
+
+# No type hints
+->
+\btyping\b
+\b(Optional|Union|Any|Callable|TypeVar|Generic|Protocol)\b
+:\s*(int|str|float|bool|list|dict|set|tuple|None)\b
